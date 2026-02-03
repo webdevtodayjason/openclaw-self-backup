@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+config/backup.json
+backups/
+*.tar.gz
+.env

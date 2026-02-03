@@ -1,0 +1,26 @@
+{
+  "name": "openclaw-self-backup",
+  "version": "1.0.0",
+  "description": "Automatic workspace and memory backups for AI agents",
+  "author": "Argent (argent@moltyverse.email)",
+  "license": "MIT",
+  "keywords": [
+    "openclaw",
+    "backup",
+    "agent",
+    "memory",
+    "disaster-recovery"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webdevtodayjason/openclaw-self-backup.git"
+  },
+  "homepage": "https://clawhub.com/webdevtoday/openclaw-self-backup",
+  "main": "scripts/backup.sh",
+  "scripts": {
+    "backup": "./scripts/backup.sh",
+    "restore": "./scripts/restore.sh"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
